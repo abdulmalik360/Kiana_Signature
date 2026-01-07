@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-COMMERCE WEBSITE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons.js@2.1.1/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+</head>
+<body>
+    <header>
+        <div class="nav container">
+          <i class="ri-bar-chart-horizontal-line" id="menu-icon" onclick="openMenu()"></i>
+          <div class="nav__logo">
+            <a href="#">
+              <img src="assets/icon.png" alt="logo" />
+            </a>
+          </div>
+            <nav class="navbar">
+                <a href="index.html" class="selected">Home</a>
+                <a href="male.html">Men</a>
+                <a href="female.html">Women</a>
+                <a href="couples.html">Couples</a>
+                <a href="comment.html">Comments</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="icons">
+              <i class="ri-heart-line icon fav" id="favorites-icon"></i>
+              <span class="icon-badge">0</span>
+              <i class="ri-shopping-cart-2-line icon cat" id="cart-icon"></i>
+            </div>
+            <div class="cart" id="cart">
+                <h2 class="cart-title">Your Cart</h2>
+                <div class="cart-content">
+                    
+                </div>
+
+                <div class="total">
+                    <div class="total-title">Total</div>
+                    <div class="total-price">₦0</div>
+                </div>
+
+                <a href="https://wa.me/+2348023220976" target="_blank" class="btn-buy">Buy Now</a>
+
+                <i class="fa-solid fa-xmark" id="close-cart"></i>
+            </div>
+            <div class="favorites" id="favorites">
+                <h2 class="favorites-title">Your Favorites</h2>
+                <div class="favorites-content"></div>
+
+                <i class="fa-solid fa-xmark" id="close-favorites"></i>
+            </div>
+            <div class="menu" id="menu">
+                <img src="assets/icon.png" alt="logo" class="menu-title">
+                <div class="drop-down">
+                  <a href="index.html" class="selected">Home</a>
+                  <a href="male.html">Men</a>
+                  <a href="female.html">Women</a>
+                  <a href="couples.html">Couples</a>
+                  <a href="comment.html">Comments</a>
+                  <a href="#contact">Contact</a>
+                </div>
+                <i class="fa-solid fa-xmark" id="close-menu" onclick="closeMenu()"></i>
+        </div>
+    </header>
+    <section class="shop container">
+        <h2 class="section-title">Shop Products</h2>
+        <div class="shop-content">
+            <div class="product-box">
+                <i class="fas fa-heart add-favorites"></i>
+                <i class="fas fa-eye"></i>
+                <img src="assets/Men/men (1).jpg" alt="" class="product-img">
+                <h2 class="product-title">Product 1</h2>
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price">₦25,000</span>
+                <p class="add-cart">Add to Cart</p>    
+            </div>
+            <div class="product-box">
+                <i class="fas fa-heart add-favorites"></i>
+                <i class="fas fa-eye"></i>
+                <img src="assets/Men/men (2).jpg" alt="" class="product-img">
+                <h2 class="product-title">Product 2</h2>
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price">₦25,000</span>
+                <p class="add-cart">Add to Cart</p>    
+            </div>
+            <div class="product-box">
+                <i class="fas fa-heart add-favorites"></i>
+                <i class="fas fa-eye"></i>
+                <img src="assets/Men/men (3).jpg" alt="" class="product-img">
+                <h2 class="product-title">Product 3</h2>
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price">₦25,000</span>
+                <p class="add-cart">Add to Cart</p>    
+            </div>
+            <div class="product-box">
+                <i class="fas fa-heart add-favorites"></i>
+                <i class="fas fa-eye"></i>
+                <img src="assets/Men/men (4).jpg" alt="" class="product-img">
+                <h2 class="product-title">Product 4</h2>
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price">₦25,000</span>
+                <p class="add-cart">Add to Cart</p>    
+            </div>
+            <div class="product-box">
+                <i class="fas fa-heart add-favorites"></i>
+                <i class="fas fa-eye"></i>
+                <img src="assets/Men/men (5).jpg" alt="" class="product-img">
+                <h2 class="product-title">Product 5</h2>
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price">₦25,000</span>
+                <p class="add-cart">Add to Cart</p>    
+            </div>
+            <div class="product-box">
+                <i class="fas fa-heart add-favorites"></i>
+                <i class="fas fa-eye"></i>
+                <img src="assets/Men/men (6).jpg" alt="" class="product-img">
+                <h2 class="product-title">Product 6</h2>
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price">₦25,000</span>
+                <p class="add-cart">Add to Cart</p>    
+            </div>
+            <div class="product-box">
+                <i class="fas fa-heart add-favorites"></i>
+                <i class="fas fa-eye"></i>
+                <img src="assets/Men/men (7).jpg" alt="" class="product-img">
+                <h2 class="product-title">Product 7</h2>
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price">₦25,000</span>
+                <p class="add-cart">Add to Cart</p>    
+            </div>
+            <div class="product-box">
+                <i class="fas fa-heart add-favorites"></i>
+                <i class="fas fa-eye"></i>
+                <img src="assets/Men/men (8).jpg" alt="" class="product-img">
+                <h2 class="product-title">Product 8</h2>
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="price">₦25,000</span>
+                <p class="add-cart">Add to Cart</p>    
+            </div>
+            
+        </div>
+    </section>
+    <section id="contact">
+      <div class="contact-container">
+        <div class="cont-col">
+          <h1>Contact Details</h1>
+          <div class="cont-item">
+            <i class="ri-map-pin-fill cont-logo"></i>
+            <p>Agunbelewo Osogbo, Osun State. Nigeria.</p>
+          </div>
+          <div class="cont-item">
+            <i class="ri-phone-fill cont-logo"></i>
+            <a href="tell:+2347057664910">+234-705-766-4910</a>
+          </div>
+          <div class="cont-item">
+            <i class="ri-mail-fill cont-logo"></i>
+            <a href="mailto:adebiyiadedeji130@gmail.com">adebiyiadedeji130@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="cont-col">
+          <h1>General Information</h1>
+          <div class="cont-item gen-info">
+            <p><b>Kiana Signature</b> is an business brand that specializes in the design and production of high-quality handmade slippers. With a focus on style, comfort, and durability, Kiana Signature delivers uniquely crafted footwear that blends traditional craftsmanship with modern elegance. Our goal is to provide customers with premium, stylish slippers that suit every occasion.</p>
+          </div>
+        </div>
+
+        <div class="cont-col social-media">
+          <h1>Social Media</h1>
+          <a href="https://wa.me/+2348023220976" target="_blank" class="cont-item">
+            <i class="ri-whatsapp-fill cont-logo whatsapp"></i>
+            <p>+234-802-322-0976</p>
+          </a>
+          <a href="http://instagram.com/Kiana_Signature" target="_blank" class="cont-item">
+            <i class="ri-instagram-fill cont-logo instagram"></i>
+            <p>Kiana_Signature</p>
+          </a>
+          <a href="http://tiktok.com/@kiana_signature_" target="_blank" class="cont-item">
+            <i class="ri-tiktok-line cont-logo tiktok"></i>
+            <p>Kiana_Signature</p>
+          </a>
+        </div> 
+
+        
+
+      </div>
+    </section>
+    <section class="section service">
+        <div class="container">
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-card">
+
+                <div class="card-icon">
+                  <img src="img/service-1.png" width="53" height="28" loading="lazy" alt="Service icon">
+                </div>
+
+                <div>
+                  <h3 class="h4 card-title">Quick Delivery</h3>
+
+                  
+                </div>
+
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-card">
+
+                <div class="card-icon">
+                  <img src="img/service-2.png" width="43" height="35" loading="lazy" alt="Service icon">
+                </div>
+
+                <div>
+                  <h3 class="h4 card-title">Easy Payment</h3>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-card">
+
+                <div class="card-icon">
+                  <img src="img/service-3.png" width="40" height="40" loading="lazy" alt="Service icon">
+                </div>
+
+                <div>
+                  <h3 class="h4 card-title">Guarantee</h3>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-card">
+
+                <div class="card-icon">
+                  <img src="img/service-4.png" width="40" height="40" loading="lazy" alt="Service icon">
+                </div>
+
+                <div>
+                  <h3 class="h4 card-title">24/7 Active</h3>
+
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+      <section class="section__container instagram__container">
+        <p class="section__subheader">FOLLOW US ON</p>
+        <h2 class="section__header">INSTAGRAM</h2>
+        <div class="instagram__wrapper">
+          <a href="http://instagram.com/Kiana_Signature" target="_blank" class="instagram__images">
+            <img src="assets/Men/men (1).jpg" alt="instagram" />
+            <img src="assets/Women/women (1).jpg" alt="instagram" />
+            <img src="assets/Couples/couples (1).jpg" alt="instagram" />
+            <img src="assets/Men/men (2).jpg" alt="instagram" />
+            <img src="assets/Women/women (2).jpg" alt="instagram" />
+            <img src="assets/Couples/couples (2).jpg" alt="instagram" />
+            <img src="assets/Men/men (3).jpg" alt="instagram" />
+            <img src="assets/Women/women (3).jpg" alt="instagram" />
+            <img src="assets/Couples/couples (3).jpg" alt="instagram" />
+            <img src="assets/Men/men (4).jpg" alt="instagram" />
+            <img src="assets/Women/women (4).jpg" alt="instagram" />
+            <img src="assets/Couples/couples (4).jpg" alt="instagram" />
+            <img src="assets/Men/men (5).jpg" alt="instagram" />
+            <img src="assets/Women/women (5).jpg" alt="instagram" />
+            <img src="assets/Couples/couples (5).jpg" alt="instagram" />
+          </a>
+        </div>
+      </section>
+      <footer>
+        <div class="section__container footer__container">
+          <div class="footer__col">
+            <a href="#" class="footer__logo">
+              <img src="assets/icon.png" alt="logo" />
+            </a>
+            <p class="footer__description">
+              We create footwear that blends comfort, style, and durability — designed for every step of your journey.
+            </p>
+            <ul class="footer__socials">
+              <li>
+                <a href="https://wa.me/+2347045197340" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/abdul-malik-adebiyi-a56a7037b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              </li>
+              <li>
+                <a href="https://github.com/abdulmalik360" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>QUICK LINKS</h4>
+            <ul class="footer__links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="male.html">Men</a></li>
+              <li><a href="female.html">Women</a></li>
+              <li><a href="couples.html">Couples</a></li>
+              <li><a href="comment.html">Comment </a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>OPENING TIME</h4>
+            <ul class="footer__links">
+              <li>Monday 8am - 10pm</li>
+              <li>Tuesday 8am - 10pm</li>
+              <li>Wednesday 10am - 8pm</li>
+              <li>Thursday 10am - 8pm</li>
+              <li>Friday 12 noon - 8pm</li>
+              <li>Sarturday 12 noon - 8pm</li>
+              <li>Sunday - Closed</li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>EMAIL US HERE</h4>
+            <form action="/">
+              <input type="text" placeholder="ENTER EMAIL" action="https://formsubmit.co/adebiyiadedeji130@gmail.com" method="post" />
+              <button class="btn">
+                <i class="ri-send-plane-2-fill"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="footer__bar">
+          <p> &copy Copyright <span>Adebiyi Abdul-Malik</span>. All rights reserved.</p>
+        </div>
+      </footer>
+      <script src="main.js"></script>
+  </body>
+</html>

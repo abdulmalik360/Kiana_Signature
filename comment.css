@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  padding: 20px;
+}
+
+.comment-section {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #000;
+}
+
+/* Layout: keep comments list at top and controls fixed at the bottom of the section */
+.comment-section {
+  display: flex;
+  flex-direction: column;
+  height: 70vh; /* allow the section to take some vertical space; adjust as needed */
+}
+.comment-section h2 {
+    text-align: center;
+}
+
+.comments-list {
+  flex: 1 1 auto;
+  overflow: auto;
+  padding-right: 8px;
+}
+
+.comment-controls {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+textarea {
+  flex: 1 1 auto;
+  min-height: 60px;
+  max-height: 160px;
+  padding: 10px;
+  resize: none;
+  box-shadow: 0 0 5px #000;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+  background-color: #3bb143;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.comment {
+  display: flex;
+  margin-top: 15px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.comment img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.comment-content {
+  flex: 1;
+}
+
+.comment-content p {
+  margin: 5px 0;
+}
+
+.comment-actions button {
+  margin-right: 5px;
+  background: #555;
+}
+
+.reply-section {
+  margin-left: 60px;
+  margin-top: 10px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  overflow: auto;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+}
+
+.modal-content input {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+}
+.select {
+    color: #ccc;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>comment-section</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <link rel="stylesheet" href="comment.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav container">
+          <i class="ri-bar-chart-horizontal-line" id="menu-icon" onclick="openMenu()"></i>
+          <div class="nav__logo">
+            <a href="#">
+              <img src="assets/icon.png" alt="logo" />
+            </a>
+          </div>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="male.html">Men</a>
+                <a href="female.html">Women</a>
+                <a href="couples.html">Couples</a>
+                <a href="comment.html" class="selected">Comments</a>
+            </nav>
+            <div class="menu" id="menu">
+                <img src="assets/icon.png" alt="logo" class="menu-title">
+                <div class="drop-down">
+                  <a href="index.html">Home</a>
+                  <a href="male.html">Men</a>
+                  <a href="female.html">Women</a>
+                  <a href="couples.html">Couples</a>
+                  <a href="comment.html" class="selected">Comments</a>
+                </div>
+                <i class="fa-solid fa-xmark" id="close-menu" onclick="closeMenu()"></i>
+        </div>
+    </header>
+    <div id="signup-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="close-signup">&times;</span>
+            <h2>Sign Up to Comment</h2>
+            <input type="text" id="firstName" placeholder="First Name">
+            <input type="text" id="lastName" placeholder="Last Name">
+            <input type="email" id="email" placeholder="Email">
+            <label for="profilePic" class="select">Select a profile picture</label>
+            <input type="file" id="profilePic" accept="image/*">
+            <div style="margin-top:8px;">
+            <img id="profilePicPreview" alt="Preview" style="max-width:80px; display:none; border-radius:50%;" />
+            </div>
+            <button id="signup-btn">Sign Up</button>
+        </div>
+    </div>
+
+    <div class="comment-section">
+        <h2>Comments</h2>
+        <div id="comments" class="comments-list"></div>
+
+        
+    </div>
+        <div class="comment-controls">
+            <textarea id="message" placeholder="Write your message..."></textarea>
+            <button id="send-btn">Send</button>
+            <button id="cancel-btn" style="display:none; background:#aaa;">Cancel</button>
+            <span id="comment-mode" style="margin-left:8px; color:#666; font-size:0.9rem"></span>
+        </div>
+    <script src="comment.js"></script>
+</body>
+</html>
